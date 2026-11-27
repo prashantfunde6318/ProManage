@@ -1,0 +1,26 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.idea/
+.vscode/
+staticfiles/
+media/
+*.sqlite3
+
+# Environment and secrets
+.env.*
+!.env.example
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Django
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
